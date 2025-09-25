@@ -1,0 +1,10 @@
+Instrucciones generales para convertir checkpoint HF -> GGUF (llama.cpp / ggml compatible)
+
+1) Exporta el checkpoint HF (model.save_pretrained)
+2) Clona el repo llama.cpp (o la herramienta de conversión que prefieras)
+3) Usa el script de conversión que incluye llama.cpp (el nombre del script puede cambiar: revisar repo)
+   ejemplo (conceptual):
+   python3 convert-hf-to-gguf.py --checkpoint_dir ./sft_out --out ./gguf_out --model-name quijote
+4) Resultado: un archivo .gguf que Ollama o llama.cpp puede cargar.
+
+IMPORTANTE: Revisa la documentación del repositorio llama.cpp o del convertidor para la sintaxis exacta.
